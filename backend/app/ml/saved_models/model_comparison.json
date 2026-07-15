@@ -1,0 +1,144 @@
+{
+    "metadata": {
+        "best_model_name": "Logistic_Regression",
+        "scaled_required": true,
+        "trained_date": "2026-07-15T14:05:20.628277",
+        "performance": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "roc_auc": 1.0,
+            "confusion_matrix": [
+                [
+                    949,
+                    0
+                ],
+                [
+                    0,
+                    51
+                ]
+            ],
+            "scaled_required": true
+        }
+    },
+    "comparison": {
+        "Logistic_Regression": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "roc_auc": 1.0,
+            "confusion_matrix": [
+                [
+                    949,
+                    0
+                ],
+                [
+                    0,
+                    51
+                ]
+            ],
+            "scaled_required": true
+        },
+        "Decision_Tree": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "roc_auc": 1.0,
+            "confusion_matrix": [
+                [
+                    949,
+                    0
+                ],
+                [
+                    0,
+                    51
+                ]
+            ],
+            "scaled_required": false,
+            "feature_importance": {
+                "avg_amount_24h": 0.9999999999998668,
+                "location_hop_speed": 8.781864124784437e-14,
+                "amount": 4.551914400962519e-14,
+                "hour": 0.0,
+                "day_of_week": 0.0,
+                "is_weekend": 0.0,
+                "is_night": 0.0,
+                "is_rooted_or_jailbroken": 0.0,
+                "is_emulator": 0.0,
+                "user_tx_velocity_10m": 0.0,
+                "is_new_device": 0.0,
+                "is_new_merchant": 0.0,
+                "device_accounts_count": 0.0
+            }
+        },
+        "Random_Forest": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "roc_auc": 1.0,
+            "confusion_matrix": [
+                [
+                    949,
+                    0
+                ],
+                [
+                    0,
+                    51
+                ]
+            ],
+            "scaled_required": false,
+            "feature_importance": {
+                "is_night": 0.25927958906436316,
+                "user_tx_velocity_10m": 0.17550749424771767,
+                "avg_amount_24h": 0.1601248705134246,
+                "amount": 0.1511652112027053,
+                "device_accounts_count": 0.10495353963556386,
+                "location_hop_speed": 0.08004971161717292,
+                "is_rooted_or_jailbroken": 0.02168747961559679,
+                "hour": 0.020937018752100807,
+                "is_new_device": 0.019523694123264795,
+                "is_new_merchant": 0.004469665622200612,
+                "is_emulator": 0.0023014025451536285,
+                "day_of_week": 3.230607359249197e-07,
+                "is_weekend": 0.0
+            }
+        },
+        "Gradient_Boosting": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "roc_auc": 1.0,
+            "confusion_matrix": [
+                [
+                    949,
+                    0
+                ],
+                [
+                    0,
+                    51
+                ]
+            ],
+            "scaled_required": false,
+            "feature_importance": {
+                "avg_amount_24h": 0.6430474352374678,
+                "device_accounts_count": 0.1833674738629444,
+                "is_night": 0.09527937433347983,
+                "user_tx_velocity_10m": 0.07830571656607607,
+                "location_hop_speed": 2.375193708011426e-14,
+                "amount": 7.887085315444596e-15,
+                "hour": 2.5031559737118404e-16,
+                "day_of_week": 0.0,
+                "is_weekend": 0.0,
+                "is_rooted_or_jailbroken": 0.0,
+                "is_emulator": 0.0,
+                "is_new_device": 0.0,
+                "is_new_merchant": 0.0
+            }
+        }
+    }
+}
